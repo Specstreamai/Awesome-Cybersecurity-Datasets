@@ -56,6 +56,7 @@ Happy learning!
 * [Common Crawl](http://commoncrawl.org/the-data/get-started/) - The Common Crawl corpus contains petabytes of data collected over the last 7 years. It contains raw web page data, extracted metadata and text extractions.
 * [Website Classification Dataset](http://data.webarchive.org.uk/opendata/ukwa.ds.1/classification/) - The entire selective archive is manually curated, including classification of sites into a two-tiered subject hierarchy. We have made this manually-generated classification information available as an open dataset, in tab-separated column format.
 * [AZSecure-data](https://www.azsecure-data.org/get-data.html) - The AZSecure-data PORTAL currently provides access to Web forums, Internet phishing websites, Twitter data, and other data.
+* [SpecStream Data Catalog](https://specstream.ai/data) : 13.8M+ structured CSV datasets covering global companies, patent innovators, US nonprofits, and research institutions with source URLs.
 
 ### URLs & Domain Names
 * [Malicious URLs Dataset](http://www.sysnet.ucsd.edu/projects/url/) - The data set consists of about 2.4 million URLs (examples) and 3.2 million features.
